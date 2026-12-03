@@ -96,9 +96,9 @@ h1 em {
   letter-spacing: 0.045em;
 }
 
-.book {
+.bundle-image {
   display: block;
-  width: min(14.25rem, 100%);
+  width: min(25rem, 100%);
   height: auto;
   margin: 0 auto;
   border-radius: 0.6rem;
